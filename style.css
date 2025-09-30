@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: 'Creepster', cursive;
+  background: radial-gradient(circle at center, #1a0033, #0d0019);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px #a0a0ff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(6, 100px);
+  grid-gap: 10px;
+}
+
+.card {
+  width: 100px;
+  height: 100px;
+  background: #f5d6a4;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  cursor: pointer;
+  transform: scale(1);
+  transition: transform 0.2s;
+}
+
+.card:active {
+  transform: scale(0.95);
+}
+
+.card span {
+  font-size: 2.5rem;
+  display: none;
+}
+
+.card.flipped span,
+.card.matched span {
+  display: block;
+}
+
+.card.flipped,
+.card.matched {
+  background: #fff;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: #111;
+  color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  width: 300px;
+}
+
+.modal h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.modal button {
+  background: #6a0dad;
+  border: none;
+  padding: 10px 20px;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 10px;
+}
